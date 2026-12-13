@@ -78,6 +78,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 | [0739-daily-temperatures](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
+| [0977-squares-of-a-sorted-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0997-find-the-town-judge) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -130,6 +131,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 | [0042-trapping-rain-water](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0042-trapping-rain-water) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
+| [0977-squares-of-a-sorted-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -155,6 +157,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 | ------- |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
+| [0977-squares-of-a-sorted-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
