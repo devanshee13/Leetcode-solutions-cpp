@@ -62,6 +62,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0045-jump-game-ii) |
 | [0054-spiral-matrix](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0054-spiral-matrix) |
@@ -128,6 +129,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0042-trapping-rain-water) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
@@ -155,6 +157,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0016-3sum-closest) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0977-squares-of-a-sorted-array) |
