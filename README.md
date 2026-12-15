@@ -67,6 +67,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 | [0045-jump-game-ii](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0045-jump-game-ii) |
 | [0054-spiral-matrix](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0134-gas-station](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0135-candy) |
@@ -131,6 +132,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 | ------- |
 | [0016-3sum-closest](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0977-squares-of-a-sorted-array) |
@@ -158,12 +160,14 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 ## Timsort
 |  |
@@ -200,4 +204,8 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0094-binary-tree-inorder-traversal) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
