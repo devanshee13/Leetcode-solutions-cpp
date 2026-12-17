@@ -95,6 +95,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0202-happy-number) |
 | [0496-next-greater-element-i](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0496-next-greater-element-i) |
 | [0997-find-the-town-judge](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0997-find-the-town-judge) |
 ## Monotonic Stack
@@ -110,6 +111,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0412-fizz-buzz) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/3345-smallest-divisible-digit-product-i) |
 ## String
@@ -135,6 +137,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 | [0042-trapping-rain-water](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0202-happy-number](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0977-squares-of-a-sorted-array) |
@@ -210,4 +213,8 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0075-sort-colors) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
