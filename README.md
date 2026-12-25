@@ -72,6 +72,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 | [0084-largest-rectangle-in-histogram](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0134-gas-station](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0135-candy) |
+| [0209-minimum-size-subarray-sum](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0209-minimum-size-subarray-sum) |
 | [0419-battleships-in-a-board](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0419-battleships-in-a-board) |
 | [0455-assign-cookies](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0455-assign-cookies) |
 | [0495-teemo-attacking](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0495-teemo-attacking) |
@@ -90,6 +91,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0209-minimum-size-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
@@ -217,4 +219,12 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0202-happy-number) |
+## Binary Search
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0209-minimum-size-subarray-sum) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/devanshee13/Leetcode-solutions-cpp-/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
